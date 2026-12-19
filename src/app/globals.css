@@ -369,10 +369,14 @@ textarea {
   border-radius: 8px !important;
 }
 
-.ant-input-affix-wrapper .ant-input {
+.ant-input-affix-wrapper .ant-input,
+div[class*="inputWrapper"] input {
   padding: 0 !important;
   height: auto !important;
   min-height: unset !important;
+  border: none !important;
+  width: 100% !important;
+  outline: none !important;
 }
 
 /* Royal Navy (#142663) + White (#ffffff/#f8fafc) + Amber (#f59e0b) Theme */
