@@ -2,16 +2,22 @@
   "name": "engine",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
-    "dev": "next dev --webpack",
-    "build": "next build --webpack",
-    "start": "node server.js",
-    "worker": "tsx worker/index.ts",
-    "db:migrate": "tsx scripts/migrate.ts",
-    "print:webhooks": "tsx scripts/print-webhooks.ts",
-    "test": "tsx scripts/run-tests.ts",
-    "lint": "eslint"
+   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
+  // "scripts": {
+  //   "dev": "next dev --webpack",
+  //   "build": "next build --webpack",
+  //   "start": "node server.js",
+  //   "worker": "tsx worker/index.ts",
+  //   "db:migrate": "tsx scripts/migrate.ts",
+  //   "print:webhooks": "tsx scripts/print-webhooks.ts",
+  //   "test": "tsx scripts/run-tests.ts",
+  //   "lint": "eslint"
+  // },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
     "@types/mssql": "^12.3.0",
