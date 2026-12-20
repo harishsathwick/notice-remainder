@@ -102,11 +102,14 @@ export async function POST(req: NextRequest) {
   // Fetch class-wise student/parent contacts from Neon DB
   let dbContacts: Array<{ phone: string; contact_name: string; store_name: string }> = [];
   if (selectedPhones.length > 0) {
-    dbContacts = selectedPhones.map((p) => ({
-      phone: p,
-      contact_name: "Selected Contact",
-      store_name: classId === "ALL" ? "All Classes" : `Class ${classId}`,
-    }));
+    dbContacts = selectedPhones.map((p) => {
+      const rawPhone = p.includes("::") ? p.split("::").slice(1).join("::") : p;
+      return {
+        phone: rawPhone,
+        contact_name: "Selected Contact",
+        store_name: classId === "ALL" ? "All Classes" : `Class ${classId}`,
+      };
+    });
   } else {
     try {
       if (classId === "DEMO" || classId === "ALL") {
