@@ -443,6 +443,10 @@ export default function WorkflowsListPage() {
                     <Eye size={13} /> Preview
                   </button>
 
+                  <Link href={`/workflows/${wf.id}/runs`} className={styles.pillBtn} title="View Agent Runs">
+                    <Activity size={13} /> Runs
+                  </Link>
+
                   <button
                     type="button"
                     disabled={duplicatingId === wf.id}

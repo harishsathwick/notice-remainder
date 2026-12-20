@@ -224,9 +224,6 @@ export async function POST(req: NextRequest) {
             });
           }
 
-          // Inbound message triggering and automatic sending to users are disabled.
-          // Inbound messages are still recorded in WA_MESSAGES and forwarded to the project webhook (if configured).
-          /*
           // Trigger Engine reply matching asynchronously
           triggerMatcher
             .processInboundReply({
@@ -251,8 +248,6 @@ export async function POST(req: NextRequest) {
           }).catch((wfErr) => {
             logger.error("Workflow Engine execution error:", wfErr);
           });
-          */
-          logger.info(`[Webhook] Received message recorded and forwarded. Automatic reply/workflow triggering is disabled.`);
         }
 
         // Process Outbound Status Updates (sent, delivered, read, failed)
