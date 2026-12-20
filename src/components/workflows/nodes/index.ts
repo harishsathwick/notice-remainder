@@ -7,7 +7,6 @@ import { ApiNode } from "./ApiNode";
 import { ConditionNode } from "./ConditionNode";
 import { CalculationNode } from "./CalculationNode";
 import { EndNode } from "./EndNode";
-import { GotoFlowNode } from "../../workflow/nodes/GotoFlowNode";
 
 export const nodeTypes = {
   trigger: TriggerNode,
@@ -18,6 +17,5 @@ export const nodeTypes = {
   api: ApiNode,
   condition: ConditionNode,
   calculation: CalculationNode,
-  goto_flow: GotoFlowNode,
   end: EndNode,
 };

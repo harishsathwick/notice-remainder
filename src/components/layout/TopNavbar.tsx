@@ -254,17 +254,6 @@ export function TopNavbar({
           >
             <Menu size={20} />
           </button>
-          {onToggleCollapse && (
-            <button
-              type="button"
-              className={styles.desktopCollapseButton}
-              onClick={onToggleCollapse}
-              title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-              aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-            >
-              {sidebarCollapsed ? <PanelLeftOpen size={18} /> : <PanelLeftClose size={18} />}
-            </button>
-          )}
           <div>
             <h1 className={styles.pageTitle}>{title}</h1>
           </div>

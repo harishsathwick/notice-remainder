@@ -1,8 +1,11 @@
 .header {
   height: 64px;
   flex-shrink: 0;
-  padding: 0 20px;
+  padding: 0 8px;
   border-radius: 22px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
